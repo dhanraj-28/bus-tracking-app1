@@ -1,8 +1,10 @@
-import React from 'react'
+import React from 'react';
+import HomeScreen from './component/passenger/trackbus';
+import { BusDetailScreen } from './component/passenger/trackbus';
 
-const App = () => {
+function App() {
   return (
-    <div>App</div>
+    <trackbus />
   )
 }
 
