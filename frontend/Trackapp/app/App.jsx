@@ -1,9 +1,6 @@
-import React from 'react';
+import React from "react";
+import Trackbus from "./components/passenger/Trackbus";
 
-function App() {
-  return (
-    <trackbus />
-  )
+export default function App() {
+  return <Trackbus/>;
 }
-
-export default App

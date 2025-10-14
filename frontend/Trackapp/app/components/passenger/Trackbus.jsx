@@ -10,7 +10,7 @@ const buses = [
   { id: "5", number: "18Ax", from: "Marina beach", to: "Central", arrival: "8:10 AM", expected: "8:45 AM" },
 ];
 
-export function HomeScreen() {
+export function Trackbus() {
   const [from, setFrom] = useState("Marina beach");
   const [to, setTo] = useState("Central");
   const router = useRouter();
@@ -48,7 +48,7 @@ export function HomeScreen() {
         renderItem={({ item }) => (
           <TouchableOpacity
             style={styles.card}
-            onPress={() => router.push({ pathname: "/busDetail", params: item })}
+            onPress={() => router.push({ pathname: "/BusDetailScreen", params: item })}
           >
             <Text style={styles.busNumber}>Bus Number: {item.number}</Text>
             <View style={styles.routeRow}>
@@ -123,4 +123,4 @@ const styles = StyleSheet.create({
 });
 
 
-export default HomeScreen;
+export default Trackbus;
