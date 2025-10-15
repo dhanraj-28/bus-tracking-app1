@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "components/themed-text.jsx", "components/themed-view.tsx", "components/parallax-scroll-view.jsx", "components/hello-wave.jsx", "app/(tabs)/index.jsx", "app/(tabs)/_layout.jsx", "hooks/use-color-scheme.web.js", "hooks/use-color-scheme.js", "hooks/use-theme-color.js"  ]
 }

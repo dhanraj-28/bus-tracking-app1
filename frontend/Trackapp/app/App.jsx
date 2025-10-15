@@ -1,9 +1,8 @@
 import React from 'react'
+import DashBoard from './component/Passenger/DashBoard'
 
 const App = () => {
-  return (
-    <div>App</div>
-  )
+  return <DashBoard />
 }
 
 export default App
