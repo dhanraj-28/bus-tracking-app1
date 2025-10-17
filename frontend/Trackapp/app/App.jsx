@@ -1,9 +1,8 @@
-import React from 'react'
+import React from "react";
+import FeedbackScreen from "./component/passenger/feedback/FeedbackScreen";
 
-const App = () => {
-  return (
-    <div>App</div>
-  )
+
+export default function App() {
+  return <FeedbackScreen/>;
 }
 
-export default App
